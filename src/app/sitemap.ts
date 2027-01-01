@@ -28,6 +28,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.8,
     },
+    {
+      url: "https://nickfig.dev/privacy",
+      lastModified: new Date(),
+      changeFrequency: "yearly",
+      priority: 0.3,
+    },
     ...caseStudies.map((study) => ({
       url: `https://nickfig.dev/work/${study.slug}`,
       lastModified: fs.statSync(path.join(CONTENT_DIR, `${study.slug}.mdx`)).mtime,
