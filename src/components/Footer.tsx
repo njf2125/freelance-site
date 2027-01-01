@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Footer() {
   return (
     <footer className="border-t" style={{ borderColor: "var(--border)" }}>
@@ -11,6 +13,13 @@ export default function Footer() {
           </p>
         </div>
         <div className="flex items-center gap-4">
+          <Link
+            href="/privacy"
+            className="font-mono text-xs"
+            style={{ color: "var(--faint)" }}
+          >
+            Privacy
+          </Link>
           <a
             href="https://github.com/njf2125"
             target="_blank"
